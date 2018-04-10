@@ -7,14 +7,9 @@ They do not require a bot user or authentication to use.
   * Go on your discord server
   * Edit a chat room
   * Create **Webhooks**
-  * And get **webhook url**
+  * And get **webhook url**  
 
-### Configuration
-In **discord_hooks.py**, edit with your settings:
-```
-webhook_url = 'https://discordapp.com/api/webhooks/ID/TOKEN'
-server_ip = '127.0.0.1'
-```
+***
 
 ## Bot
 Bot are a way to user interact with third tier app.  
@@ -44,13 +39,4 @@ channel id = 328301020429018971
   * Go on your discord server
   * **User Settings** > **Appearance** > **Enable Developer Mode** > Done
   * Find user on the right side in the User panel > Right click > **Copy ID**  
-
-### Configuration
-In **discord_bot.py**, edit with your settings:
-```
-bot_channel = '<channel_id>'
-bot_token = '<bot_token>'
-admin_list=('<admin_id>',)
-```  
-
 
