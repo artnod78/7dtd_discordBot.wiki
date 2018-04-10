@@ -1,5 +1,5 @@
-1. [[Bot]]
-1. [[Webhook]]
-1. [[ChannelID]]
-1. [[UserID]]
+1. Create [[Bot]]
+1. Create [[Webhook]]
+1. Get [[ChannelID]]
+1. Get [[UserID]]
 
